@@ -1,0 +1,17 @@
+//REM **Code Declaration for ‘Interface’ and ‘Type’**
+	Interface X{
+		a=number
+		b=string
+	}
+	Type X={
+		a: number
+		B: string
+	}
+Note: The interface block implicitly declares X as a number and string variables, while the type block explicitly declares an alias containing a number and a string variable for full definition.
+***Exam Notes Continued***
+Note: CI=Continuous Integration
+	CD=Continuous Delivery and Deployment
+CI and CD are great for microservices, which are modular software components.
+The CI/CD Pipeline Explained:
+The CI/CD pipeline is a process of creating a software product quickly and efficiently.
+Note: Subscribe to Eye on Tech:
